@@ -85,3 +85,12 @@
 
 [Mentor-of-champions-program]
   other = 'Mentor(a) no <a href="{{ .url }}">Programa de Campeãs e Campeões da rOpenSci</a>'
+
+[Our-External-Advisors]
+  other = 'Nosso conselho consultivo externo'
+
+[Our-Alumni]
+  other = 'Ex-integrantes da equipe'
+
+[Our-Research-Fellows]
+  other = 'Bolsistas de pesquisa'
