@@ -94,3 +94,102 @@
 
 [Our-Research-Fellows]
   other = 'Bolsistas de pesquisa'
+
+[About]
+  other = 'Sobre'
+
+[Donate]
+  other = 'Doar'
+
+[Careers]
+  other = 'Vagas'
+
+[Contact]
+  other = 'Contato'
+
+[Blog]
+  other = 'Blog'
+
+[Tech-Notes]
+  other = 'Notas técnicas'
+
+[Projects]
+  other = 'Projetos'
+
+[Packages]
+  other = 'Pacotes'
+
+[Category]
+  other = 'Categoria'
+
+[All]
+  other = 'Todos'
+
+[Submit-A-Package]
+  other = 'Submeter um pacote'
+
+[Use-Cases]
+  other = 'Casos de uso'
+
+[Help-Wanted]
+  other = 'Procura-se ajuda'
+
+[Community]
+  other = 'Comunidade'
+
+[Community-calls]
+  other = 'Conversas com a comunidade'
+
+[Coworking]
+  other = 'Sessões de coworking'
+
+[Events]
+  other = 'Eventos'
+
+[Contributing-Guide]
+  other = 'Guia de contribuição'
+
+[Resources]
+  other = 'Recursos'
+
+[Guides-and-Books]
+  other = 'Guias e livros'
+
+[Talks-Publications]
+  other = 'Palestras e publicações'
+
+[Training]
+  other = 'Capacitação'
+
+[Package-Docs]
+  other = 'Documentação dos pacotes'
+
+[Search]
+  other = 'Buscar'
+
+[Translation]
+  other = 'Tradução'
+
+[We-are-hiring]
+  other = 'Estamos contratando!'
+
+[Software-Peer-Review]
+  other = 'Revisão de software por pares'
+
+[Our-Team]
+  other = 'Nossa equipe'
+
+[Documentation]
+  other = 'Documentação'
+
+[Newsletter]
+  other = 'Boletim de notícias'
+
+[Cite-rOpenSci]
+  other = 'Citar a rOpenSci'
+
+[Privacy-Policy]
+  other = 'Política de privacidade'
+
+[cc-by-text]
+  other = 'Exceto quando indicado de outra forma, o conteúdo deste site está sob a licença CC-BY.'
